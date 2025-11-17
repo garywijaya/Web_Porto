@@ -1,0 +1,577 @@
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #2c3e50;
+  transition: background 0.3s, color 0.3s;
+}
+
+
+/* Header */
+.hero {
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+  position: relative;
+}
+.profile-photo {
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease-in-out;
+}
+#toggle-theme {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: white;
+  color: #2c3e50;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+#toggle-theme:hover {
+  background: #ecf0f1;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2c3e50;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: #1abc9c;
+}
+
+/* Konten */
+.content {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+.section {
+  margin-bottom: 3rem;
+}
+.section h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+}
+
+/* Card */
+.card, .project {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-bottom: 1.5rem;
+}
+.card:hover, .project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Galeri */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.gallery img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Formulir Kontak */
+form {
+  margin-top: 1rem;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+form button {
+  background: #3498db;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+form button:hover {
+  background: #2980b9;
+}
+
+/* Footer */
+.footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+.social-links a {
+  color: #1abc9c;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Animasi */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+  .gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+}
+
+#bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1920px;
+  height: 1080px;
+  transform: translate(-50%, -50%) scale(0.85); /* atur scale sesuai kebutuhan */
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.95;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 2rem;
+}
+
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  margin-bottom: 1rem;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.navbar li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+.navbar li a:hover {
+  color: #6faee8;
+}
+.navbar {
+  background-color: #2c3e50;
+  padding: 1rem;
+}
+
+.skill-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.tab-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.tab-button:hover,
+.tab-button.active {
+  background: #2980b9;
+}
+.skill-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #2c3e50;
+}
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #3498db, #1abc9c);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#scrollTopBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Tab Keterampilan Bergaya Modern */
+.tab-container {
+  background: #ecf0f1;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tab-header {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tab-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.tab-btn:hover,
+.tab-btn.active {
+  background: #2980b9;
+  transform: scale(1.1);
+}
+
+.tab-content {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+.skill-layout-horizontal {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.skill-tabs-horizontal {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-start;
+}
+
+.tab-horizontal {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #3498db;
+  background-color: #3498db;
+  color: white;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+.tab-horizontal:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+.tab-horizontal.active {
+  background-color: transparent;
+  color: #3498db;
+  font-weight: bold;
+  box-shadow: inset 0 0 0 2px #3498db;
+}
+
+.skill-content-area {
+  margin-top: 1rem;
+}
+
+.tab-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+@keyframes idleFloat {
+  0%   { transform: translateY(0); opacity: 1; }
+  50%  { transform: translateY(-5px); opacity: 0.95; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.idle-fade {
+  animation: idleFloat 3s ease-in-out infinite;
+  transition: color 0.3s, text-shadow 0.3s;
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.idle-fade:hover {
+  color: #6faee8;
+  text-shadow: 0 0 8px rgba(84, 40, 219, 0.6);
+}
+
+/* Mode Gelap */
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #ecf0f1;
+}
+
+body.dark-mode .section,
+body.dark-mode .tab-content,
+body.dark-mode .project,
+body.dark-mode .card,
+body.dark-mode form,
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: rgba(44, 62, 80, 0.6);
+  color: #ecf0f1;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .navbar,
+body.dark-mode footer {
+  background-color: rgba(44, 62, 80, 0.85);
+  color: #ecf0f1;
+}
+
+body.dark-mode a {
+  color: #6faee8;
+}
+
+body.dark-mode #toggle-theme {
+  background-color: rgba(236, 240, 241, 0.1);
+  color: #ecf0f1;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/*Ini carosel buat galeri */
+
+.carousel-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 60px; 
+}
+
+.carousel-track {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem 0;
+  transition: transform 0.5s ease;
+  will-change: transform;
+  justify-content: flex-start; 
+}
+
+.carousel-item {
+  flex: 0 0 45%; 
+  opacity: 0.5;
+  transform: scale(0.9);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.carousel-item.active {
+  flex: 0 0 55%; 
+  opacity: 1;
+  transform: scale(1);
+  background: white;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(52, 152, 219, 0.7);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+  transition: background 0.3s;
+}
+
+.carousel-btn.left { left: 10px; } /* Lebih ke dalam */
+.carousel-btn.right { right: 10px; }
+
+.carousel-btn:hover { 
+  background: rgba(41, 128, 185, 0.9); 
+}
+
+/* warna navbar dark mode */
+.navbar a.nav-link {
+  color: white;
+  padding: 0.5rem 1rem;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar a.nav-link.active {
+  color: #6faee8;
+  font-weight: bold;
+  transform: scale(1.05); /* sedikit membesar saat aktif */
+}
+
+.navbar a.nav-link.active::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40%;
+  height: 4px;
+  background: #6faee8;
+  border-radius: 2px;
+  opacity: 0;
+  animation: fadeLine 0.4s forwards;
+}
+
+@keyframes fadeLine {
+  from { opacity: 0; transform: translateX(-50%) scaleX(0.5); }
+  to   { opacity: 1; transform: translateX(-50%) scaleX(1); }
+}
+
+.project {
+  padding-left: 2rem; 
+  list-style-type: disc;
+}
+
+.project li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+/*penyesuaian dark mode*/
+body.dark-mode .carousel-item.active {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ecf0f1;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+body.dark-mode .carousel-item h3,
+body.dark-mode .carousel-item p {
+  color: #ecf0f1;
+}
+
+body.dark-mode form input,
+body.dark-mode form textarea {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ecf0f1;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+body.dark-mode .project h3,
+body.dark-mode .project li {
+  color: #ecf0f1;
+}
+
+body.dark-mode #scrollTopBtn:hover {
+  background: linear-gradient(135deg, #6faee8, #3498db);
+}
+
+
+
+

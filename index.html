@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Gary Christian Wijaya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<header class="hero">
+  <video autoplay muted loop id="bg-video">
+    <source src="video-web.mp4" type="video/mp4" />
+    Browser kamu tidak mendukung video HTML5.
+  </video>
+
+  <div class="hero-overlay">
+    <div class="container">
+      <img src="foto-gary-web.jpeg" alt="Foto Gary" class="profile-photo" />
+      <h1 class="nama-gary idle-fade">Gary Christian Wijaya</h1>
+      <p>Departemen Teknik Elektro dan Teknologi Informasi FT UGM | Mahasiswa Teknologi Informasi</p>
+      <button id="toggle-theme">🌙 Mode Gelap</button>
+    </div>
+  </div>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggleBtn = document.getElementById('toggle-theme');
+
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+
+      // Ganti teks tombol sesuai mode
+      if (document.body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = '☀️ Mode Terang';
+      } else {
+        toggleBtn.textContent = '🌙 Mode Gelap';
+      }
+    });
+
+    // Tombol scroll ke atas
+    const scrollBtn = document.getElementById('scrollTopBtn');
+
+    window.addEventListener('scroll', () => {
+      scrollBtn.style.display = document.documentElement.scrollTop > 300 ? 'block' : 'none';
+    });
+
+    scrollBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Tab interaktif
+    const tabButtons = document.querySelectorAll('.tab-horizontal');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        tabButtons.forEach(btn => btn.classList.remove('active'));
+        tabContents.forEach(content => content.style.display = 'none');
+
+        button.classList.add('active');
+        const tabId = button.getAttribute('data-tab');
+        document.getElementById(tabId).style.display = 'block';
+      });
+    });
+  });
+</script>
+
+
+ <nav class="navbar">
+  <ul>
+    <li><a href="#tentang" class="nav-link">Tentang</a></li>
+    <li><a href="#keterampilan" class="nav-link">Keterampilan</a></li>
+    <li><a href="#proyek" class="nav-link">Proyek</a></li>
+    <li><a href="#galeri" class="nav-link">Galeri</a></li>
+    <li><a href="#kontak" class="nav-link">Kontak</a></li>
+  </ul>
+</nav>
+
+
+  <main class="content">
+    <section id="tentang" class="section" data-aos="fade-up">
+      <h2>Tentang Saya</h2>
+      <p>Gary, seorang mahasiswa yang selalu ingin mengembangkan dirinya demi Tuhan dan bangsa Indonesia. Dengan mengolah diri di bidang akademik melalui konsistensi peraihan prestasi dan beasiswa akademik sejak sekolah dasar, menjadikan diri saya seorang yang gigih dan konsisten mempertanggungjawabkan kompetensi. Selama mencetak prestasi pada berbagai kompetisi tingkat nasional, saya memimpin beberapa kelompok kompetesi dan menyadari terdapat potensi gemilang dalam setiap individu dan komunitas yang dapat dikembangkan secara optimal. Maka, saya berkomitmen mengembangkan diri saya secara seimbang dalam aspek non-akademik dan akademik melalui usaha terbaik pada setiap proses dinamika sehingga dapat diperoleh pengalaman guna memimpin dan melayani masyarakat sekitar saya dengan mengedepankan integritas untuk berdampak konkret demi kemajuan bangsa dan kesejahteraan sosial.</p>
+    </section>
+
+    <section id="keterampilan" class="section" data-aos="fade-up">
+  <h2>Keterampilan</h2>
+  <div class="skill-layout-horizontal">
+    <div class="skill-tabs-horizontal">
+      <button class="tab-horizontal active" data-tab="bahasa">Bahasa</button>
+      <button class="tab-horizontal" data-tab="teknis">Teknis</button>
+      <button class="tab-horizontal" data-tab="nonteknis">Non-Teknis</button>
+    </div>
+
+    <div class="skill-content-area">
+      <div class="tab-content" id="bahasa">
+        <ul>
+          <li>Bahasa Indonesia (Sangat Unggul, Skor 708, UKBI)</li>
+          <li>Bahasa Inggris (Advanced, Band 7.0, IELTS Prediction Test)</li>
+          <li>Bahasa Jerman (Beginner, Setara A2, Kursus Goethe-Institut)</li>
+          <li>Bahasa Mandarin (Beginner, Skor 141, YCT 4)</li>
+          <li>Bahasa Jawa (Aktif)</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="teknis" style="display: none;">
+        <ul>
+          <li>Google Workspace</li>
+          <li>Microsoft Office</li>
+          <li>Canva</li>
+          <li>Media Sosial</li>
+          <li>Mikrokontroler</li>
+          <li>Pemrograman (C++)</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="nonteknis" style="display: none;">
+        <ul>
+          <li>Kepemimpinan pengabdi (berbasis moral, mengutamakan kepentingan pengikut)</li>
+          <li>Konsisten (bertanggung jawab dalam setiap perkataan dan keputusan)</li>
+          <li>Disiplin (menghargai waktu dan kepatuhan dalam bertugas)</li>
+          <li>Integritas (jujur dan berhati nurani benar)</li>
+          <li>Kolaborasi (bekerja sama dengan komunikatif dalam tim)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="proyek" class="section" data-aos="fade-up">
+      <h2>Pengalaman Organisasi</h2>
+      <ul class="project">
+        <h3>Anggota Administrasi dan Kesekretariatan Unit Kerja Presidium 2023/2024</h3>
+        <li>Membantu pengurus presidium dalam menyusun Proposal Kegiatan hingga penyelesaian Laporan Pertanggungjawaban (LPJ) serta evaluasi.</li>
+      <li>Membantu pengurus presidium dalam mendata informasi lebih dari 500 siswa dan staff (guru dan karyawan), termasuk mengelola formulir daring untuk berbagai keperluan penunjang kegiatan bersama rekan pengurus lainnya.</li>
+      </ul>
+    </div>
+      <ul class="project">
+        <h3>Koordinator Kelompok Meneliti JB 2023/2024</h3>
+        <li>Mengelola sekaligus memimpin kolaborasi tim riset ilmiah hingga berhasil meraih predikat juara pada lebih dari 5 kompetisi tingkat nasional dalam bidang STEM maupun sosial humaniora.</li>
+        <li>Berperan aktif dalam memandu tim untuk menyusun karya tulis ilmiah, presentasi, dan poster ilmiah dengan pendampingan oleh guru pendamping, hingga diakhiri dengan memimpin jalannya refleksi dan evaluasi hasil penelitian bersama anggota tim untuk perbaikan berkelanjutan serta pembelajaran antaranggota.</li>
+      </ul>
+      </div>
+    </section>
+
+  <section id="galeri" class="section" data-aos="fade-up">
+  <h2>Galeri Pencapaian</h2>
+
+  <div class="carousel-container">
+    <button class="carousel-btn left">&#10094;</button>
+
+    <div class="carousel-track">
+      <div class="carousel-item">
+        <img src="ITS.jpg" alt="Proyek 1" />
+        <h3>BEPRO Beacon Biomedis ITS 2024</h3>
+        <p>Saya meraih Juara 3 dalam BEPRO BEACON ITS 2024, sebuah kompetisi teknik biomedis tingkat nasional yang menantang peserta untuk menguasai aspek kognitif, pemrograman, serta rekayasa perangkat medis. Pada babak final, saya mengembangkan prototipe IoT, sebuah oximeter berbasis ESP32 yang mengukur SpO₂ dan denyut nadi, sekaligus mempresentasikan desain, fungsi, dan validasinya di hadapan dewan juri.</p>
+      </div>
+      <div class="carousel-item">
+        <img src="KOFEIN.jpg" alt="Proyek 2" />
+        <h3>Kofein FF UNAIR 2024</h3>
+        <p>Saya meraih Juara 1 dalam KOFEIN Fakultas Farmasi UNAIR 2024, sebuah olimpiade farmasi tingkat nasional yang menguji pemahaman peserta pada konsep kimia, farmasetika, biologi molekuler, dan analisis kasus saintifik. Kemenangan ini dicapai melalui rangkaian seleksi ketat yang meliputi tes teori, analisis soal berbasis riset, serta babak cepat tepat yang menuntut ketelitian dan kecepatan berpikir.</p>
+      </div>
+      <div class="carousel-item">
+        <img src="SWAG.jpg" alt="Proyek 3" />
+        <h3>SWAG UGM 2024</h3>
+        <p>Saya meraih Juara 1 dalam Agrovista SWAG UGM 2024, sebuah kompetisi nasional yang menilai kemampuan analisis, ketajaman berpikir kritis, serta pemahaman peserta terhadap isu pertanian dan teknologi. Prestasi ini dicapai melalui proses seleksi ketat yang meliputi penilaian argumentasi ilmiah, ketepatan penyusunan gagasan, dan penyampaian yang meyakinkan di hadapan dewan juri.</p>
+      </div>
+      <div class="carousel-item">
+        <img src="USD.jpg" alt="Proyek 4" />
+        <h3>SICON USD 2024</h3>
+        <p>Saya meraih Juara 1 dalam SICON USD 2024, sebuah kompetisi cerdas cermat kimia tingkat nasional yang menguji pemahaman konsep dasar hingga lanjutan secara cepat, tepat, dan mendalam. Prestasi ini diperoleh melalui babak teori dan adu ketangkasan yang menuntut ketelitian, analisis cepat, serta kemampuan berpikir logis di bawah tekanan waktu.</p>
+      </div>
+    </div>
+
+    <button class="carousel-btn right">&#10095;</button>
+  </div>
+</section>
+
+
+    <section id="kontak" class="section" data-aos="fade-up">
+      <h2>Kontak</h2>
+      <p>Email: <a href="mailto:fitzwibu@gmail.com">fitzwibu@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/gary-christian-wijaya-0124132b8" target="_blank">https://linkedin.com/in/gary-christian-wijaya-0124132b8</a></p>
+
+<h3>Kirim Pesan</h3>
+<form action="https://formspree.io/f/movybezd" method="POST">
+  <input type="text" name="nama" placeholder="Nama Anda" required />
+  <input type="email" name="email" placeholder="Email Anda" required />
+  <textarea name="pesan" rows="5" placeholder="Pesan Anda"></textarea>
+  <button type="submit">Kirim</button>
+</form>
+    </section>
+  </main>
+<button id="scrollTopBtn" title="Kembali ke atas">⬆</button>
+  <footer class="footer">
+    <p>&copy; 2025 Gary Christian Wijaya. Made with Love and Passion.</p>
+    <div class="social-links">
+      <a href="https://github.com/garywijaya" target="_blank">GitHub</a> |
+      <a href="https://linkedin.com/in/gary-christian-wijaya-0124132b8" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+ <script>
+  // Mode gelap
+  document.getElementById('toggle-theme').addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+  });
+
+  // Tombol scroll ke atas
+  const scrollBtn = document.getElementById('scrollTopBtn');
+
+  window.addEventListener('scroll', () => {
+    if (document.documentElement.scrollTop > 300) {
+      scrollBtn.style.display = 'block';
+    } else {
+      scrollBtn.style.display = 'none';
+    }
+  });
+
+  scrollBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>
+
+<script src="script.js"></script>
+
+
